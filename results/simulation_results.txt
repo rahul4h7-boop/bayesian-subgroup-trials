@@ -1,0 +1,14 @@
+K=6 subgroups, 40 patients/arm/subgroup, 400 simulated trials per scenario
+scenario                 method          RMSE  cover90  power  false+ any false+
+No effect anywhere       Pooled         0.087      -      -       -          -  
+No effect anywhere       Independent    0.225     0.90    -      0.05       0.27
+No effect anywhere       Hierarchical   0.114     0.97    -      0.02       0.07
+Same effect everywhere   Pooled         0.090      -      -       -          -  
+Same effect everywhere   Independent    0.231     0.89   0.38     -          -  
+Same effect everywhere   Hierarchical   0.120     0.96   0.69     -          -  
+Graded effects           Pooled         0.225      -      -       -          -  
+Graded effects           Independent    0.225     0.89   0.33    0.02       0.02
+Graded effects           Hierarchical   0.184     0.85   0.40    0.07       0.07
+One subgroup benefits    Pooled         0.241      -      -       -          -  
+One subgroup benefits    Independent    0.221     0.91   0.84    0.04       0.19
+One subgroup benefits    Hierarchical   0.188     0.88   0.56    0.05       0.16
